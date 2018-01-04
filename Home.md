@@ -1,8 +1,8 @@
-Git Installation:
+### Git Installation:
 
-### # Windows:
+* Windows:
 http://git-scm.com/download/win
-### # Mac
+* Mac
 http://git-scm.com/download/mac
-### # Linux
+* Linux
 $ sudo apt-get install git
