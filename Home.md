@@ -1,6 +1,6 @@
 Git Installation:
 
-# Windows:
+### # Windows:
 http://git-scm.com/download/win
 
 # Linux
